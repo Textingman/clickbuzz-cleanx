@@ -70,8 +70,8 @@ function VerifyPageContent() {
         {/* Logo/Brand */}
         <div className="flex justify-center mb-8">
           <Image 
-            src="/Airthorne_Logo.svg"
-            alt="Airthorne"
+            src="/Clean-x logo.webp"
+            alt="Clean-X"
             width={320} 
             height={107}
             className="h-12 w-auto"
@@ -126,7 +126,7 @@ function VerifyPageContent() {
         {/* Footer */}
         <div className="text-center pt-6 border-t border-[#E5E7EB]">
           <p className="text-xs text-[#6B7280]">
-            Secured by Airthorne
+            Secured by Clean-X
           </p>
         </div>
       </div>

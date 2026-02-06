@@ -1,51 +1,22 @@
 import Link from 'next/link';
-import Image from 'next/image';
 import { Shield, Target, Users, Zap } from 'lucide-react';
+import Navigation from '../components/Navigation';
+import Footer from '../components/Footer';
 
 export default function AboutPage() {
   return (
     <div className="min-h-screen bg-white">
-      {/* Navigation */}
-      <nav className="bg-white shadow-sm border-b border-[#E5E7EB]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-20">
-            <div className="flex items-center">
-              <Link href="/" className="flex-shrink-0">
-                <Image
-                  src="/Airthorne_Logo.svg"
-                  alt="Airthorne"
-                  width={500} 
-                  height={167}
-                  className="h-12 w-auto"
-                />
-              </Link>
-            </div>
-            <div className="hidden md:block">
-              <div className="ml-10 flex items-baseline space-x-6">
-                <Link href="/" className="text-[#6B7280] hover:text-[#1F7A8C] px-3 py-2 text-sm font-medium">
-                  Home
-                </Link>
-                <Link href="/about" className="text-[#1F2937] hover:text-[#1F7A8C] px-3 py-2 text-sm font-medium">
-                  About
-                </Link>
-                <Link href="/getquote" className="bg-[#B7E87B] text-[#1F1F1F] hover:bg-[#A4DA64] px-6 py-2 rounded-md text-sm font-semibold transition-colors">
-                  Get a Quote
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </nav>
+      <Navigation />
 
       {/* Hero Section */}
       <section className="bg-gradient-to-b from-[#F4F3EF] to-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-5xl font-extrabold text-gray-900 mb-6">
-              About Airthorne
+              About Clean-X
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              We believe in delivering exceptional service that exceeds expectations. Quality isn't just what we do—it's who we are.
+              We believe in delivering exceptional cleaning service that exceeds expectations. Quality isn't just what we do—it's who we are.
             </p>
           </div>
         </div>
@@ -57,13 +28,13 @@ export default function AboutPage() {
           <div>
             <h2 className="text-4xl font-bold text-gray-900 mb-6">Our Mission</h2>
             <p className="text-lg text-gray-600 mb-4">
-              At Airthorne, we're committed to providing professional services that make a real difference in our customers' lives. We understand that quality service isn't just about getting the job done—it's about building lasting relationships based on trust and excellence.
+              At Clean-X, we're committed to providing professional cleaning services that make a real difference in our customers' lives. We understand that a clean space isn't just about appearance—it's about creating a healthy, welcoming environment where you can thrive.
             </p>
             <p className="text-lg text-gray-600 mb-4">
-              Every project we undertake is an opportunity to demonstrate our dedication to craftsmanship, reliability, and customer satisfaction. We don't cut corners, and we don't compromise on quality.
+              Every cleaning project we undertake is an opportunity to demonstrate our dedication to excellence, reliability, and customer satisfaction. We use eco-friendly products and proven techniques to deliver outstanding results.
             </p>
             <p className="text-lg text-gray-600">
-              Our goal is simple: to be the service provider you can count on, every single time.
+              Our goal is simple: to be the cleaning service provider you can count on, every single time.
             </p>
           </div>
           <div className="bg-[#F0F9F4] rounded-2xl p-8">
@@ -75,7 +46,7 @@ export default function AboutPage() {
                 <div className="ml-4">
                   <h3 className="text-lg font-semibold text-gray-900 mb-2">Excellence in Every Detail</h3>
                   <p className="text-gray-600">
-                    We believe that quality service starts with attention to detail and a commitment to doing things right.
+                    We believe that quality cleaning starts with attention to detail and a commitment to doing things right.
                   </p>
                 </div>
               </div>
@@ -86,7 +57,7 @@ export default function AboutPage() {
                 <div className="ml-4">
                   <h3 className="text-lg font-semibold text-gray-900 mb-2">Trust & Reliability</h3>
                   <p className="text-gray-600">
-                    Your trust is earned through consistent, dependable service that meets and exceeds expectations.
+                    Your trust is earned through consistent, dependable cleaning service that meets and exceeds expectations.
                   </p>
                 </div>
               </div>
@@ -97,7 +68,7 @@ export default function AboutPage() {
                 <div className="ml-4">
                   <h3 className="text-lg font-semibold text-gray-900 mb-2">Responsive Service</h3>
                   <p className="text-gray-600">
-                    We're here when you need us, with prompt responses and efficient service delivery.
+                    We're here when you need us, with flexible scheduling and efficient service delivery.
                   </p>
                 </div>
               </div>
@@ -110,9 +81,9 @@ export default function AboutPage() {
       {/* Why Choose Us Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-gray-900 mb-4">Why Choose Airthorne</h2>
+          <h2 className="text-4xl font-bold text-gray-900 mb-4">Why Choose Clean-X</h2>
           <p className="text-xl text-gray-600">
-            Our commitment to quality service sets us apart
+            Our commitment to quality cleaning sets us apart
           </p>
         </div>
 
@@ -121,9 +92,9 @@ export default function AboutPage() {
             <div className="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
               <Shield className="w-8 h-8 text-[#B7E87B]" />
             </div>
-            <h3 className="text-lg font-semibold text-gray-900 mb-2">Quality Guaranteed</h3>
+            <h3 className="text-lg font-semibold text-gray-900 mb-2">Satisfaction Guaranteed</h3>
             <p className="text-gray-600">
-              We stand behind our work with comprehensive warranties and guarantees.
+              We stand behind our work with a 100% satisfaction guarantee on all cleaning services.
             </p>
           </div>
 
@@ -131,9 +102,9 @@ export default function AboutPage() {
             <div className="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
               <Users className="w-8 h-8 text-[#B7E87B]" />
             </div>
-            <h3 className="text-lg font-semibold text-gray-900 mb-2">Professional Team</h3>
+            <h3 className="text-lg font-semibold text-gray-900 mb-2">Experienced Team</h3>
             <p className="text-gray-600">
-              Our experienced professionals are licensed, certified, and dedicated to excellence.
+              Our cleaning professionals are thoroughly trained, background-checked, and dedicated to excellence.
             </p>
           </div>
 
@@ -141,9 +112,9 @@ export default function AboutPage() {
             <div className="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
               <Zap className="w-8 h-8 text-[#B7E87B]" />
             </div>
-            <h3 className="text-lg font-semibold text-gray-900 mb-2">Fast & Efficient</h3>
+            <h3 className="text-lg font-semibold text-gray-900 mb-2">Flexible Scheduling</h3>
             <p className="text-gray-600">
-              We respect your time with prompt service and efficient project completion.
+              We work around your schedule with convenient appointment times and same-day service available.
             </p>
           </div>
 
@@ -151,9 +122,9 @@ export default function AboutPage() {
             <div className="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
               <Target className="w-8 h-8 text-[#B7E87B]" />
             </div>
-            <h3 className="text-lg font-semibold text-gray-900 mb-2">Customer Focused</h3>
+            <h3 className="text-lg font-semibold text-gray-900 mb-2">Eco-Friendly Products</h3>
             <p className="text-gray-600">
-              Your satisfaction is our priority, and we're not done until you're completely happy.
+              We use environmentally safe cleaning products that are effective and safe for your family and pets.
             </p>
           </div>
         </div>
@@ -163,71 +134,21 @@ export default function AboutPage() {
       <section className="bg-gradient-to-r from-[#1F7A8C] via-[#2493A3] to-[#B7E87B] py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl font-bold text-white mb-6">
-            Ready to Experience Quality Service?
+            Ready for a Spotless Space?
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            Join the customers who trust Airthorne for professional, reliable service.
+            Join the customers who trust Clean-X for professional, reliable cleaning service.
           </p>
           <Link
             href="/getquote"
             className="inline-block px-8 py-4 bg-white text-[#1F7A8C] text-lg font-semibold rounded-lg hover:bg-[#F9FAFB] transition-colors shadow-lg"
           >
-            Get Started Today
+            Get Quote
           </Link>
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="bg-[#1F2937] text-white py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-3 gap-8">
-            <div>
-              <h3 className="text-xl font-bold mb-4">Airthorne</h3>
-              <p className="text-gray-400">
-                Professional services you can trust.
-              </p>
-            </div>
-            <div>
-              <h4 className="font-semibold mb-4">Company</h4>
-              <ul className="space-y-2">
-                <li>
-                  <Link href="/about" className="text-gray-400 hover:text-white">
-                    About
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/privacy" className="text-gray-400 hover:text-[#B7E87B]">
-                    Privacy Policy
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/terms" className="text-gray-400 hover:text-[#B7E87B]">
-                    Terms of Service
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-semibold mb-4">Contact</h4>
-              <p className="text-gray-400 mb-2">
-                62 Hypolita St
-              </p>
-              <p className="text-gray-400 mb-2">
-                Saint Augustine, FL 32084
-              </p>
-              <p className="text-gray-400 mb-2">
-                +1 (617) 210-8911
-              </p>
-              <p className="text-gray-400">
-                info@airthorne.com
-              </p>
-            </div>
-          </div>
-          <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2025 Airthorne. All rights reserved.</p>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }
