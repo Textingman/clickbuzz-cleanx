@@ -65,8 +65,8 @@ function VerifyPageContent() {
 
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#F4F3EF] to-white flex items-center justify-center px-4">
-      <div className="max-w-md w-full bg-white rounded-2xl shadow-xl p-8">
+    <div className="min-h-screen bg-[#F2FBF7] flex items-center justify-center px-4">
+      <div className="max-w-md w-full bg-white rounded-2xl shadow-xl p-8 border border-[#E3EAE8]">
         {/* Logo/Brand */}
         <div className="flex justify-center mb-8">
           <Image 
@@ -80,11 +80,11 @@ function VerifyPageContent() {
 
         {/* Verification Content */}
         <div className="text-center mb-8">
-          <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
-            <CheckCircle className="w-12 h-12 text-[#B7E87B]" />
+          <div className="w-20 h-20 bg-[#D9F7E8] rounded-full flex items-center justify-center mx-auto mb-6">
+            <CheckCircle className="w-12 h-12 text-[#0F3D3A]" />
           </div>
           
-          <h2 className="text-2xl font-bold text-[#1F2937] mb-4">
+          <h2 className="text-2xl font-bold text-[#1F1F1F] mb-4">
             Verify Your Number
           </h2>
           
@@ -95,7 +95,7 @@ function VerifyPageContent() {
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               placeholder="Enter phone number"
-              className="w-full bg-gray-50 rounded-lg p-6 text-3xl font-bold text-[#1F2937] tracking-wider text-center border-2 border-[#E5E7EB] focus:border-[#1F7A8C] focus:outline-none transition-colors"
+              className="w-full bg-[#F2FBF7] rounded-lg p-6 text-3xl font-bold text-[#1F1F1F] tracking-wider text-center border-2 border-[#E3EAE8] focus:border-[#0F3D3A] focus:outline-none transition-colors"
             />
           </div>
 
@@ -106,12 +106,12 @@ function VerifyPageContent() {
             className={`w-full py-4 px-6 rounded-lg text-lg font-semibold transition-all ${
               isRedirecting
                 ? 'bg-gray-400 cursor-not-allowed'
-                : 'bg-[#B7E87B] hover:bg-[#A4DA64] text-white shadow-lg hover:shadow-xl'
+                : 'bg-[#D9F7E8] hover:bg-[#C7F0DF] text-[#0F3D3A] shadow-lg hover:shadow-xl'
             }`}
           >
             {isRedirecting ? (
               <span className="flex items-center justify-center">
-                <svg className="animate-spin -ml-1 mr-3 h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                <svg className="animate-spin -ml-1 mr-3 h-5 w-5 text-[#0F3D3A]" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
                   <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
                   <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
                 </svg>
@@ -124,8 +124,8 @@ function VerifyPageContent() {
         </div>
 
         {/* Footer */}
-        <div className="text-center pt-6 border-t border-[#E5E7EB]">
-          <p className="text-xs text-[#6B7280]">
+        <div className="text-center pt-6 border-t border-[#E3EAE8]">
+          <p className="text-xs text-[#5F6B6A]">
             Secured by Clean-X
           </p>
         </div>
@@ -137,10 +137,10 @@ function VerifyPageContent() {
 export default function VerifyPage() {
   return (
     <Suspense fallback={
-      <div className="min-h-screen bg-gradient-to-b from-[#F4F3EF] to-white flex items-center justify-center">
+      <div className="min-h-screen bg-[#F2FBF7] flex items-center justify-center">
         <div className="text-center">
-          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-[#1F7A8C] mx-auto"></div>
-          <p className="mt-4 text-[#6B7280]">Loading...</p>
+          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-[#0F3D3A] mx-auto"></div>
+          <p className="mt-4 text-[#5F6B6A]">Loading...</p>
         </div>
       </div>
     }>
