@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Airthorne",
-  description: "SMS verification for businesses",
+  title: "Clean-X | Professional Cleaning Services",
+  description: "Transform your space with our cleaning expertise. Professional cleaning services for homes, offices, and more.",
 };
 
 export default function RootLayout({
